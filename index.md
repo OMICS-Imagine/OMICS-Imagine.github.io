@@ -4,7 +4,7 @@ layout: homepage
 
 ## About Me
 
-I lead the Multi-Omics Analytics group in the Bioinformatics Hub of [Institut Imagine](https://www.institutimagine.org/en) (INSERM UMR 1163, Paris). I set the strategy for multi-omics data analysis, technology adoption, and pipeline development across research and translational programs.
+I lead the Multi-Omics Analytics group in the Bioinformatics Hub of [Institut Imagine](https://www.institutimagine.org/fr/equipes/patrick-nitschke-et-maria-emilia-puig-lombardi) (INSERM UMR 1163, Paris). I set the strategy for multi-omics data analysis, technology adoption, and pipeline development across research and translational programs.
 
 I am a computational biologist working on high-dimensional sequencing data and reproducible workflows. My work spans genome biology, cancer, human genetics, and immunology. I previously worked as Principal Scientist in Precision Oncology at Sanofi, where I developed spatial biology approaches for research and development, and held academic positions at the University of Oxford (EMBO Long-Term Fellow, Department of Oncology) and Institut Curie (Ph.D. in Genomics).
 
@@ -49,6 +49,7 @@ I am a computational biologist working on high-dimensional sequencing data and r
 Project code from the hub is published in the [OMICShub-Imagine](https://github.com/OMICShub-Imagine/) organization.
 
 - [Capture_HiC_bThal](https://github.com/OMICShub-Imagine/Capture_HiC_bThal): capture Hi-C of the beta-globin locus in beta-thalassemia models with engineered deletions and inversions
+- [ForkLiftR](https://github.com/OMICS-Imagine/ForkLiftR): public release in preparation
 - [HaileyHailey_multiOME](https://github.com/OMICShub-Imagine/HaileyHailey_multiOME): analysis code for Xenium and Visium profiling of Hailey-Hailey disease
 - [mETHYLotest](https://github.com/OMICShub-Imagine/mETHYLotest): unified pipeline for DNA methylation analysis (EPIC arrays, WGBS, and long-read)
 - [PhosView](https://github.com/OMICShub-Imagine/PhosView): public release in preparation
@@ -63,4 +64,4 @@ Project code from the hub is published in the [OMICShub-Imagine](https://github.
 - [GitHub](https://github.com/OMICShub-Imagine/)
 - [ORCID 0000-0001-6387-8740](https://orcid.org/0000-0001-6387-8740)
 - [Scopus 57205727069](https://www.scopus.com/authid/detail.uri?authorId=57205727069)
-- [Institut Imagine](https://www.institutimagine.org/en)
+- [Institut Imagine](https://www.institutimagine.org/fr/equipes/patrick-nitschke-et-maria-emilia-puig-lombardi)
