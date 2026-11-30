@@ -49,7 +49,7 @@ I am a computational biologist working on high-dimensional sequencing data and r
 Project code from the hub is published in the [OMICShub-Imagine](https://github.com/OMICShub-Imagine/) organization.
 
 - [Capture_HiC_bThal](https://github.com/OMICShub-Imagine/Capture_HiC_bThal): capture Hi-C of the beta-globin locus in beta-thalassemia models with engineered deletions and inversions
-- [ForkLiftR](https://github.com/OMICS-Imagine/ForkLiftR): public release in preparation
+- [RepliScope](https://github.com/OMICS-Imagine/RepliScope): differential replication timing tools, public release in preparation
 - [HaileyHailey_multiOME](https://github.com/OMICShub-Imagine/HaileyHailey_multiOME): analysis code for Xenium and Visium profiling of Hailey-Hailey disease
 - [mETHYLotest](https://github.com/OMICShub-Imagine/mETHYLotest): unified pipeline for DNA methylation analysis (EPIC arrays, WGBS, and long-read)
 - [PhosView](https://github.com/OMICShub-Imagine/PhosView): public release in preparation
