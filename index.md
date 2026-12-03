@@ -31,7 +31,7 @@ I am a computational biologist working on high-dimensional sequencing data and r
 
 ## Selected Publications
 
-- Doldi N, Nitschké P, de Dieuleveult M, Puig Lombardi E. **mETHYLotest: a unified toolkit for reproducible multi-platform DNA methylation analysis.** *Bioinformatics* (2026), in press.
+- Doldi N, Nitschké P, de Dieuleveult M, Puig Lombardi E. **mETHYLotest: a unified toolkit for reproducible multi-platform DNA methylation analysis.** *Bioinformatics* (2026). [doi:10.1093/bioinformatics/btag884](https://doi.org/10.1093/bioinformatics/btag884)
 - Borry R, et al. **STAG2 mutations fine-tune the ALK-driven oncogenic program in ALK-positive anaplastic large cell lymphoma.** *Blood* (2026). [doi:10.1182/blood.2025032902](https://doi.org/10.1182/blood.2025032902)
 - Assan F, et al. **ADAR1 loss-of-function variants altering RNA editing define a new interferon-dependent psoriasis subtype.** *Journal of Experimental Medicine* (2026). [doi:10.1084/jem.20260054](https://doi.org/10.1084/jem.20260054)
 - Ceccacci S, et al. **Multiomic analysis reveals an IFN-driven cellular landscape effectively targeted by ruxolitinib in Hailey-Hailey disease.** *bioRxiv* (2026). [doi:10.64898/2026.06.01.729262](https://doi.org/10.64898/2026.06.01.729262)
@@ -49,10 +49,10 @@ I am a computational biologist working on high-dimensional sequencing data and r
 Project code from the hub is published in the [OMICShub-Imagine](https://github.com/OMICShub-Imagine/) organization.
 
 - [Capture_HiC_bThal](https://github.com/OMICShub-Imagine/Capture_HiC_bThal): capture Hi-C of the beta-globin locus in beta-thalassemia models with engineered deletions and inversions
-- [RepliScope](https://github.com/OMICS-Imagine/RepliScope): differential replication timing tools, public release in preparation
 - [HaileyHailey_multiOME](https://github.com/OMICShub-Imagine/HaileyHailey_multiOME): analysis code for Xenium and Visium profiling of Hailey-Hailey disease
 - [mETHYLotest](https://github.com/OMICShub-Imagine/mETHYLotest): unified pipeline for DNA methylation analysis (EPIC arrays, WGBS, and long-read)
-- [PhosView](https://github.com/OMICShub-Imagine/PhosView): public release in preparation
+- [PhosView](https://github.com/OMICShub-Imagine/PhosView): Shiny application for global and phosphoproteomics data analysis
+- [RepliScope](https://github.com/OMICS-Imagine/RepliScope): R package for differential replication timing exploration (REPLI-seq)
 - [Spatial_sandbox](https://github.com/OMICShub-Imagine/Spatial_sandbox): snippets for spatial omics analytics
 - [Training](https://github.com/OMICShub-Imagine/Training): introductory RNA-seq training in R for wet-lab scientists
 - [ZCCHC8-MTR4_custom](https://github.com/OMICShub-Imagine/ZCCHC8-MTR4_custom): reanalysis of public ZCCHC8 RIP-seq and RBM7 iCLIP data on the NEXT complex
